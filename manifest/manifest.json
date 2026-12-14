@@ -225,10 +225,15 @@
    "size": 8686592,
    "sha256": "077fedf6d5a0a2211a3cb4e3dc304907aa681db357758d98bee25218723c5afd"
   },
+  "0.1.69": {
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.69-to-0.1.71.bin",
+   "size": 8686592,
+   "sha256": "ffe702938d93bfcb0d26fc6605aeeeccfc0396d2d8260c028413d8bfb9b86e08"
+  },
   "0.1.70": {
    "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.70-to-0.1.71.bin",
    "size": 8686592,
-   "sha256": "9fcc21087763e7db23584ae3b0f2052927eb9563f1eac9ba10ed694b20840f47"
+   "sha256": "233349f7584834d62b58f5e39a5c69963cc072151cbd4b769722694967422b79"
   }
  }
 }
