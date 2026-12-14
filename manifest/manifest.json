@@ -1,224 +1,230 @@
 {
- "latest": "0.1.68",
+ "latest": "0.1.69",
  "notes": [
+  "النسخة دي بتصلح المشكلة اللي كانت في 0.1.68: شاشة التقفيل كانت بتطلع «اللي اتقبض فعلاً» و«على العملاء» بصفر، وإجمالي صافي الربح كان بيطلع نفس رقم الدرج. دلوقتي الأرقام بتتحسب صح من الإيصالات",
   "تعديل سعر إيصال اتسلّم بقى بيتحرك في التقفيل: الإيراد والربح بيتحسبوا بسعر الإيصال اللي انت كتبته، مش بالفلوس اللي اتقبضت بس",
   "إجمالي صافي الربح في التقفيل بقى بسعر الإيصالات، فلو عدّلت السعر لفوق الربح بيزيد، ولو قلّلت الربح بينزل وبتشوف الخسارة",
-  "التقفيل بقى بيوريك أربع أرقام جنب بعض: إيراد الأجهزة المسلّمة بسعر الإيصالات، اللي اتقبض فعلاً (كاش)، اللي على العملاء (فرق السعر عن المقبوض)، وربح الأجهزة المسلّمة",
-  "لو الفرق لسه ما اتحصّلش، بيتسجل دين على العميل وبيظهر في شاشة الديون، ولما تحصّله بيدخل «الداخل» والدين بيتقفل",
-  "الخزنة والدرج زي ما هما: بيعرضوا الفلوس اللي اتقبضت فعلاً بس، مش أي فلوس لسه ما وصلتش",
+  "لو الإيصال كان متسدد بالكامل وغيّرت السعر، الفرق بيتسجل «تصحيح سعر» في المقبوضات والنقدي بيتحرك معاه. لو كان متسدد جزء، الفرق بيسجل دين على العميل",
+  "الشغل اللي لسه في الورشة بقى داخل في إجمالي صافي الربح بسعر إيصالاته، وبيبان في كارت «شغل مفتوح في الورشة»",
   "لو عدّلت سعر إيصال داخل فترة مقفولة، التقفيل القديم ما بيتلمسش خالص، والفرق بيتسجل «تسوية سعر» في الفترة الحالية وبيبان في التقفيل",
+  "الخزنة والدرج زي ما هما: بيعرضوا الفلوس اللي اتقبضت فعلاً بس، مش أي فلوس لسه ما وصلتش",
   "مفيش أي تغيير في بياناتك"
  ],
  "updates": {
   "0.1.22": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.22-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "a9444a59dcb53c1ace728bd91a3226c7a8e40321b4d1055089f185e6584fdeaf"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.22-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "e82415252093a05c8c52695492d188415dbd1c6d8b9323de77a403e18f3869b3"
   },
   "0.1.23": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.23-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "3529414610c5ab32a235e243a69066ef8fcbf429a60524b9646452bb544d8ee2"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.23-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "abf0b8c543628046e097c5ae8c66e08f8ae9941c9f9f154e3724a33a5b88b7b3"
   },
   "0.1.24": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.24-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "a3f8f37977c115d7ee8d5dc4cd7ca7772866cdd1b38ca749ca6877cb7ae014ed"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.24-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "2eaf5fde2df36e9eb1a8877819a5212bb75d5b8dca035bfb3e76287198dde957"
   },
   "0.1.25": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.25-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "c116144d13a2ac40359bfcfd64cce19c5fac5aac7a2115e557d2d0f47c786354"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.25-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "92af0afc159eb01b3f5246bafe95329010d16186d82dbfcebecc4717edd873f2"
   },
   "0.1.26": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.26-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "b20669601dd68ddec071678f874d6ca5712ffe5786482f87c4ead1dd4cf9a57d"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.26-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "2d16f52590286b5ef394c6447336e44a34d6336f17fd3c78f8af1b201cc612cb"
   },
   "0.1.27": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.27-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "ef5811177aa2bf9f973a801ce79b07472c63e6f442224fa14ad44c58868c6098"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.27-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "56f36ba0cfc218dcbd1397bbfb01a65cb0047a211b241561aee5cb8214be2809"
   },
   "0.1.28": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.28-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "22cc934b792f68883c58de2f74b624c71c35499d40dd1a8a9961f3f4ed50987b"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.28-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "7dcc8c66f3f03ac5e91ece191eef6798adc3dbe76ce82cb21bf1302a10ed5816"
   },
   "0.1.29": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.29-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "b302ff2b113f7c21c6522cbabd2d7535e39b038a0041f8b2a5092e2d92c26b4b"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.29-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "416a4718757bd2ddcd3a83b798e10093daddbf3a55902cc3cedaaa91f94c0296"
   },
   "0.1.30": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.30-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "2c640fd2596f9428475e2964d50cf0ee6ede33e25bb5d32d4126cfa16b1b7a88"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.30-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "1685c90e01d8f5850110ce72999b5fd908458c8fa6cf2dfee605c647dd96a11c"
   },
   "0.1.31": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.31-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "720793a4ea1029ff18285b3ec09acdce1d22835d35c6a0ff475afbfef080f154"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.31-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "9f8f75fb8b285deb224d97de74312e7857c64c6e1dbcdceb14bc857444903988"
   },
   "0.1.32": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.32-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "63240a849a29f7d047c8063446c8a084912bb083f0074ac75ade82ef1a2e7b67"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.32-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "ba7f28af286dd533b135bb049ea01ca92a1257ea602bf096d180873bbed305b2"
   },
   "0.1.33": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.33-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "677ee15f9ded601915b4ad0e42903050f5e55607f64ba41da105d7d3f88ece19"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.33-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "7dcc835e74882392fe532054f443fcb66a2e5ee7caafc61952693165e99374ae"
   },
   "0.1.34": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.34-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "893bcd43289c95c4b45a8ee82eeb985583de240b0b7c4745a335837218b2cde5"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.34-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "d14858b80eb9446d89ec4aeb9751583e4aabbc2764f85b1d4bfb9a6fbde8f802"
   },
   "0.1.35": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.35-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "6722ed61d3c6104b91172f4d27ad952e31f5cb24705e6adf048a48416bcbee61"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.35-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "aec34b8f3433e788876a9609efc49bb540fb1184f35adaead3f223953e424c23"
   },
   "0.1.36": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.36-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "5d84473a8979d7936172d3dfcf665d1d6bcd917add229b7236b3e43b13af5e84"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.36-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "26520eca46be169e38ed0681d49cb9123ae62aa6d80aa2bf483234c85d491ec1"
   },
   "0.1.37": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.37-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "1f76c8482b494dc8c147a8f01cde9407b5b1849bc48d36a2fb6fe2e9353655e2"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.37-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "aa78db0116a567f62a7842330898e6636f433486fd18a77c3cbba47bc946015f"
   },
   "0.1.38": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.38-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "24f12f8f7a3f7f3adf89a23db4a25a87cb6fea930dd57a17913bd257c5143b64"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.38-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "08f4a41fd4f37e850aa068730953621603fc8663e4bafbdeec3903ee72c8fd41"
   },
   "0.1.39": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.39-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "5ab85a4da89f525218e5dc8216dbf9d175dabc7c4dfca51d75426902579b6e9a"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.39-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "743b8f931eb211e0d4518a040a91d8030862dbd073817339667f628e4cd6d660"
   },
   "0.1.40": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.40-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "76caff2e8a9665fdc4e1a515da2a4879fe3b64283b8867eeceb4e6c5df547fac"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.40-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "743bd5ba08f0bd0e05a665a81f6fe31398c8f63d3143cd5cad2abce79d93aed8"
   },
   "0.1.41": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.41-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "c78461e5b70e44bb3ba5f16f2ab3052dcd99ca162962b5fbe9f278b06aaeb2bd"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.41-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "f7c55d835191b41d65c8475ea94b55368a6ff30dcbfbc487312108ba83dd3872"
   },
   "0.1.42": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.42-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "88bd81037e2a463aed502564f29a7cf88442af1949fa587e53fb591b79b9e1d8"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.42-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "5ba9dabd2e2618bf4b579f758245680e8ff96784f4166f0bbe3bd7bb06fa834c"
   },
   "0.1.43": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.43-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "148b276af8650cf5e402030fae0d877aaa23f99d7063e4c3eeebbc7d73194a89"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.43-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "2de0d8481b8431e8704b072ff38af20b1a7f10732c0e5c0652f1034ec4319fa9"
   },
   "0.1.44": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.44-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "9483ef1b67ed17cc62e524c9eebcc718f8cca0b55685891d693775e4c3dd319e"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.44-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "68c53c5488a7e4acea3369c10938f089a129d1d05851776ef4fa49c26d2f227f"
   },
   "0.1.45": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.45-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "1f5ff9b4b146cd5e09150131787797fd2d3e9250370c2f104f3310c5802d6db9"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.45-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "7e7354dd158c7f6075f28387c74f975796701c6866365b7b2f1b185c5cceddb2"
   },
   "0.1.46": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.46-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "9b8be0ff8958597de6a52532731abe42eb7716fd8f8c2f09999c7c10c7805762"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.46-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "8b9a460bc4d6d1f90c72063556a11d8d3e6060c4bdc085d146e11e8fac76d340"
   },
   "0.1.47": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.47-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "b1382b9c8a613e2bf30395534cd43a97f6c4c411a959c66a7d140cfb4e8f2e58"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.47-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "2699489e9e9af72a0bb1e94c692f7d785545c3eaf6fb51a79e2c4e30456307f4"
   },
   "0.1.48": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.48-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "aa6194e1e984bca76bb9fa79c8e19b76e4e48f6415f0b1c213bdb11f315ca3f5"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.48-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "2b53b2a166759cdac0971aca8d8ff9da942af8da3e8bd50ed5cff3d87ec7d2f5"
   },
   "0.1.49": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.49-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "46f0671e777bf47df1403d4a42423913eac7eda6544eda230995d8ce57b71dd9"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.49-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "7921e77b4872f8fb22ba03158fb30c9299d5f869d89ed5f5b4478225ebc20a26"
   },
   "0.1.50": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.50-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "1207b2171046cfa71d2d777335a4bf7cd35e68cffeffe8ab1c1886b76bd40a3c"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.50-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "bd7cd810bd0412feae348d75ca5694fa7be4b331df1c9821406a7b0595eed69b"
   },
   "0.1.51": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.51-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "00fed04f2739a7eab19d953eee492f58b955085d5a1988f1678c7bccc06cb343"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.51-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "bae3e8ef72a27f00d9a70c0adc013ee476fbedce1223123627012ca1b3eae472"
   },
   "0.1.52": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.52-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "3bf92c33d4341dae90105f7cca162d11d2446b6a9e98cae2f7cdbeaf3a5ab97d"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.52-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "fea76547996c8cda52ee11d54e35d16b1f398853f79398c260cc91b1921d7483"
   },
   "0.1.53": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.53-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "cea010bf8538369422575ab48db7345f376cafdc36f9265bd1376dbca2575973"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.53-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "3ca7eb673f007c48a9392990f8775bc883a071fcfe79b3d044b010ac81db5a92"
   },
   "0.1.54": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.54-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "a974e39c1a0c36d1424fed7beb6544b33194d3c67d7ea02307ba4e7a0604033b"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.54-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "09a2752aac43f9ff7083a8807edd0eb40e1c59d39ca80ae9faa2217098bdd0ea"
   },
   "0.1.55": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.55-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "3495626ffec0758d2cbbbd4cfeb04e48a8f01cc365b0c7dd610a40744a67adf4"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.55-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "d5b7d2cd7c88e177253b957657fa5f3d6a5f18112feed64419f7e8c8864509f4"
   },
   "0.1.56": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.56-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "39715b41e8119246b5a1c0fad9dde8a77498707f4862667f8d52f5a0d3a15019"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.56-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "6632df102f7a30c9755e4c463307e190f9720f4a88a62d2e239a97608d5874a6"
   },
   "0.1.57": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.57-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "8a101c41239b29a0d78cfe536dd752bb9c7df5036e215b59ae2badc4b9083d2a"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.57-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "8e5f56ba018d6501d132f0f2e9b47e681f26938063eeb9a80d5dba302c1f112c"
   },
   "0.1.60": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.60-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "00a624a49b9132649375e08a1b1405de7a6bfcf81b6129a80c2b299bce2bf9bc"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.60-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "3ff6b73e5c04756eceee9f18cf1cc2cf7a9d6a2b74373dcf021bba2bcdf25ef8"
   },
   "0.1.61": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.61-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "559d1d5bd92cb2fcb51b6a9154f446a9a438b239f4deed0983ef7e6ea3d28035"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.61-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "236c4501f24de60e0fbf335ff6ea594d74e4408f510c8cc48fa85f0cabc25b3e"
   },
   "0.1.62": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.62-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "19e5e12433c444cc7bfa373b169876a8e122d09ff465e501fbd6a3a12f0ac36b"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.62-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "90a0ae03762634a4b3855967307e7ef541f04b7c757f368ec562a8f220274c77"
   },
   "0.1.63": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.63-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "133fce23706b4c5b790dc985cc5956b40b8b8bbebc112ac93c0ebcdd9cbd281c"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.63-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "6517c601384a0ce1a09664b9d92a7d32c1e8fef9798cd3cd8b0a6b6ca0254635"
   },
   "0.1.64": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.64-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "ee5564207b0635cb450fa292809263ae05f611779e5e469a0df276f6c3e9210b"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.64-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "0215ccc5cf21a5e8af6b61ea6cdc64499e09957e4b0eae6dd1de25bb88271e76"
   },
   "0.1.65": {
-   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.65-to-0.1.68.bin",
-   "size": 8685056,
-   "sha256": "34c40b626777b2e5007e94fe3bd294ab6a8ce7ea2558895c0e1928ee7fbc7937"
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.65-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "292337e4701efa921c051098013fbb8c64604f6c7519cc6c7fa63898997dbd49"
+  },
+  "0.1.68": {
+   "url": "https://raw.githubusercontent.com/mohab9999/qpower-updates/main/QPower-Update-0.1.68-to-0.1.69.bin",
+   "size": 8686080,
+   "sha256": "c82933116f6b7897d578d822c41ed5d0cbc896f400ca56d6a0c1d47d438cae61"
   }
  }
 }
