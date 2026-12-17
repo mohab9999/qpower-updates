@@ -1,0 +1,257 @@
+{
+ "latest": "0.1.79",
+ "notes": [
+  "تسجيل قطعة غيار من الموبايل كان بيرفض حتى لو صورة الفاتورة متصوّرة — اتصلح",
+  "رسالة الصورة بقت تقولك صوّرها من زرار 📷 اللي فوق في نفس النافذة",
+  "التنبيهات بقت تطلع فوق الشاشة، مش تغطي الأزرار اللي تحت",
+  "مفيش أي تغيير في بياناتك"
+ ],
+ "updates": {
+  "0.1.22": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.22-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "a2915a3379afe45d70dc44ba80c509886d1bcddb1961746f37205e80756e0d5f"
+  },
+  "0.1.23": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.23-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "501a4f3adfc05fc96f5b45c8691e52cbb91c06fdce9aae074c98d0eec7e39a16"
+  },
+  "0.1.24": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.24-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "2a8c1ff63eeefba6426a189941076c2e3f1809de12995f2a2de8f2c470f59187"
+  },
+  "0.1.25": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.25-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "ffeaf05d348a2a9a7a263006f277c4da7885fe0a66ac8d49df6cfee0b14f834e"
+  },
+  "0.1.26": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.26-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "9eae77551c246f72556308074ca48ba30b79898017632c879d73152fc3317ac2"
+  },
+  "0.1.27": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.27-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "71e7cb6e081da75246e83d8cad75608c420dfb325e63b0ea073ca62dff0e92ed"
+  },
+  "0.1.28": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.28-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "80a476f945e3bf65d58eaf98e7300a3ac260f7378755ee05bd019469e9fa4a82"
+  },
+  "0.1.29": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.29-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "f620491f58a365a1e02ac1c2919b8fca3c7ab5901347f3b9942bc07a2ffde591"
+  },
+  "0.1.30": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.30-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "9846459ea9cf7a9fddbe09930358627635d821d845d10d3d0a610a97a315f563"
+  },
+  "0.1.31": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.31-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "dc6e9e76f1077438244f29f6c36fc7d9b2737707a8f21717e479973c63a48bd0"
+  },
+  "0.1.32": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.32-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "60e4dd3d20b2a93934fb68afa74b9ef3216ccc4af8ab55066ad78392674416c2"
+  },
+  "0.1.33": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.33-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "8d2f8de90d652caaf1af6ee041594ec23c1efe039978b93465c3646655f1831f"
+  },
+  "0.1.34": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.34-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "b7bde0ffd04d743c156b5db80a6f778dfed2ee15bf0ac864e945dd37223df64c"
+  },
+  "0.1.35": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.35-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "334167739157aa4d3453d0b44b9b60422bf5a772e480557b12b49fd1af9f5b54"
+  },
+  "0.1.36": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.36-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "014e790330220a337dfe0b94b20ad5964ec817216aa898d329d9379831bf65ca"
+  },
+  "0.1.37": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.37-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "7facca559a57c1142c56e12c47f389a4e1b7cecdefdfbe1b4c745f2d04517e0c"
+  },
+  "0.1.38": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.38-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "93b304e9268fd59d8949bbc3cc104d6816b731ca3bbed901de2d5406d85e5b97"
+  },
+  "0.1.39": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.39-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "0e521a774371473abcae34f248b0b1c16d4e1ff7df9e0d8d0c1a53b5cdac597d"
+  },
+  "0.1.40": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.40-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "756442d27ec91db1ee23f12c17ca20ab7281a63858ffd61e7f2b877c8aa9685e"
+  },
+  "0.1.41": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.41-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "bd5bd747f8ebb50df923f83d51d6815f6195a79ae33fe724a30bf232f9cdec81"
+  },
+  "0.1.42": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.42-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "7d90084e772eee793ba51ac9dbfde8b45e2bbce1c68d9a42957ca09174f4ef6f"
+  },
+  "0.1.43": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.43-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "553bb69a6ebdac69a6b98bddf8749adf782b477846c22f39d2d2d86fa34e3590"
+  },
+  "0.1.44": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.44-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "1327034f2f1ea0aca0a180d612a91410206c442e2bb258eec3987d928593b4b6"
+  },
+  "0.1.45": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.45-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "ec71678f74354cc95136dea12de2ef1f89a11bc9f730c4d9a37d859abdb4c795"
+  },
+  "0.1.46": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.46-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "48f37539b1f4c5d4b8d9f7f8445809ddc48fad8d398107559b6fdb33c26d8bf0"
+  },
+  "0.1.47": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.47-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "e164d1db8f8b1877c9d8d17e884c42cbd8292dc03fd3218e9c948ddff2f04d08"
+  },
+  "0.1.48": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.48-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "37bbfca307e030d00f0679eec410364e46a21a8b82d061d395a4d59229719b21"
+  },
+  "0.1.49": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.49-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "901c58590ea01ef0def7af1425037ef9b2a7a775d29b85e9b5d1688fe5ab357b"
+  },
+  "0.1.50": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.50-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "a285af982c871be0e2b3409798623ba7083459121e90f5200b9b5b955157e672"
+  },
+  "0.1.51": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.51-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "6c3745f8636c85268964611ab1ef987d59428d49a275e3c618726bee73f39ff2"
+  },
+  "0.1.52": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.52-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "ce5e090b87333fed7fd54e01166153bfd148b89bd4efacfb07c4a2354d8926d0"
+  },
+  "0.1.53": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.53-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "cc87cfce4ceba3dc8b56e2ad43b6717858fa008e323071b9160a7b9082456ca5"
+  },
+  "0.1.54": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.54-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "0e1af53caf93de8409c0c1e1d5561077955842342c42e312353d2f42c774daf4"
+  },
+  "0.1.55": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.55-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "342c056b5c8521e48c425a2c97bc82500e59887521e048c213e09d6c5e2431f6"
+  },
+  "0.1.56": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.56-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "4ccbbe5899410cd3b6f19a3c7f3b34c81c070b23ff1eb6600320ea325d479c95"
+  },
+  "0.1.57": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.57-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "ca1e6d68fac172eb7792ea6ca9820d73597b3dbb1df296b35be1a8763d48f8d5"
+  },
+  "0.1.60": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.60-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "25d02f360668d0ed04566d98d7217633165d4bca520ce33ef69367ce6e74a3fd"
+  },
+  "0.1.61": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.61-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "6554239fbea7dc9bd6df5482f8cb6ba3e558c96377906047fb2ad7044432e680"
+  },
+  "0.1.62": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.62-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "0fc966915dd1850dc5bbb4e392dc7c9de4457e3466178c0daec4c6718e5f5641"
+  },
+  "0.1.63": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.63-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "1b45e822f7ca70cd321f6d77d87f3c0618195ea994373182947d10573da11b76"
+  },
+  "0.1.64": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.64-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "9630dd61ea7dc06fc2b5c96f4e2336e841500786273d971fa1b893be520cbe1a"
+  },
+  "0.1.65": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.65-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "bbf427ef8aa9db0fa8fbda3427d8ae56dcf0c3b0205dfcf95b797adcfc3440ec"
+  },
+  "0.1.68": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.68-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "b2f65556da7b6788f506599228d36e74241765d37bd42cf692f11d2a8f79ae5e"
+  },
+  "0.1.69": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.69-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "dd2a18ad3f8cbb1751eb5c4eb2ef7f1632eeae9e150f1c89a57b7f3e71fadd03"
+  },
+  "0.1.70": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.70-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "7de13746404fb1bbdcdc1b833baedf12865c3c210e513edbcdd147f2b853468d"
+  },
+  "0.1.71": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.71-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "3238f81d69b2221444bb3cae6560bcfaf2e88957df75018f2a178bed39a73a09"
+  },
+  "0.1.76": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.76-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "166338998cb352dcbe60925d7001d542b47a2807132f831445d1c8ec405b3388"
+  },
+  "0.1.77": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.77-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "8e431d9eb38d29ee0219e06cb789712b2026d90f40cb02c369eb648bee9317a3"
+  },
+  "0.1.78": {
+   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.78-to-0.1.79.bin",
+   "size": 8688640,
+   "sha256": "99818669958f0103bfbe41ce5ca19e9257e3ae1afafe6c37e483b24cc814075b"
+  }
+ },
+ "fullUrl": "https://mega.nz/file/Ug13iAaT#6ZQqIr5nj2rxseYQgRwadZdkMQPo0hwghQACZJsCPVE"
+}
