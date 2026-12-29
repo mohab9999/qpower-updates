@@ -252,7 +252,7 @@
    "sha256": "2c3af9a2814cf268bfbacd7cd004b554860f4b2bde35596825d7cd8c1edcada0"
   },
   "0.1.79": {
-   "url": "https://qpower-upd.qpower-w7qb.workers.dev/p/f/QPower-Update-0.1.79-to-0.1.80.bin",
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.80/QPower-Update-0.1.79-to-0.1.80.exe",
    "size": 6427136,
    "sha256": "05b307b5f1a479fc685b4160da7b26f528d2629c936cde2880235740f79adaa1"
   }
