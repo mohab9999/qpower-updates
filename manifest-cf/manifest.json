@@ -1,256 +1,255 @@
 {
- "latest": "0.1.82",
+ "latest": "0.1.83",
  "notes": [
-  "اسم الفني/المحل بقى بيظهر في شاشة «لم تستلم» وفي جدول الأجهزة — اللي من غير اسم بيظهر «فنيين ومحلات»",
-  "الاسم بيتحفظ من خانة الفني/المحل أو من خانة اسم العميل، مفيش اسم بيتضيع",
-  "زرار واتساب التذكير مش بيظهر في زيارات الفني/المحل",
+  "زرار واتساب التذكير مش بيظهر في زيارات الفني/المحل — حتى الزيارات القديمة اللي من غير اسم",
+  "كل أزرار الواتساب بتختفي في زيارات الفني/المحل، ومحاولة الإرسال بترفض برسالة",
   "مفيش أي تغيير في بياناتك"
  ],
  "updates": {
   "0.1.22": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.23": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.24": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.25": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.26": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.27": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.28": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.29": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.30": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.31": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.32": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.33": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.34": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.35": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.36": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.37": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.38": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.39": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.40": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.41": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.42": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.43": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.44": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.45": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.46": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.47": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.48": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.49": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.50": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.51": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.52": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.53": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.54": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.55": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.56": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.57": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.60": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.61": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.62": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.63": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.64": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.65": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.68": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.69": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.70": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.71": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.76": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.77": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.78": {
-   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Repair-Setup-0.1.82.exe",
-   "size": 124134212,
-   "sha256": "e6eead6bd53fee7bfa946b545159d13acc20307061f08151270e4f8dfb0f1d22"
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Repair-Setup-0.1.83.exe",
+   "size": 124134096,
+   "sha256": "154c3204c2646071ec9dc555d30fa6bff9da1b5cc716aec1913ed23961c75b52"
   },
   "0.1.79": {
    "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.81/QPower-Update-0.1.79-to-0.1.80.exe",
@@ -266,6 +265,11 @@
    "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.82/QPower-Update-0.1.81-to-0.1.82.exe",
    "size": 6439936,
    "sha256": "b22977f2daa58c664289a4d3569769c4440ddd0e5627277f36e794faf0b81ca4"
+  },
+  "0.1.82": {
+   "url": "https://github.com/mohab9999/qpower-updates/releases/download/v0.1.83/QPower-Update-0.1.82-to-0.1.83.exe",
+   "size": 6439936,
+   "sha256": "3a2697a6f6f31b10c34a6d4fca4a38b92ed34fd42726d6472892ecf1d4dc2d55"
   }
  }
 }
